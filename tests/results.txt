@@ -1,0 +1,8 @@
+PASS: 16 pages served by Node; 38 distinct internal links/assets fetched; unique titles, one H1 per page, descriptions, canonical links, image alt attributes, JSON-LD, 16 sitemap entries, private robots directives, 5 product records.
+Browser interaction test: NOT RUN to completion; sandbox Chromium blocked navigation with ERR_BLOCKED_BY_ADMINISTRATOR. Run tests/browser_test.py on your machine.
+Homepage: offline Chromium rendering, scroll down/up and scroll reveal passed
+Mobile homepage: viewport, menu toggle and Escape passed
+Shop DOM: search, filter, add, quantity, mocked storage write and demo checkout passed
+Contact form DOM: local validation and confirmation passed
+Offline browser rendering uses inlined local assets; product fetch and storage mocked. Actual navigation and persistent browser storage across pages remain unverified.
+PASS: offline Chromium homepage and products: all images decoded; all five bottle choices update size and link; Home keyboard event; transparent footer styling; mobile viewport width.
